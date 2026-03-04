@@ -1,0 +1,408 @@
+/* =========================================================
+   STYLES.CSS — Brochure Moderno y Responsivo
+   Autor: Jorge Andrade + ChatGPT (GPT-5)
+   ========================================================= */
+
+/* ===== Variables globales ===== */
+:root {
+  --color-bg: #f2efe6;
+  --color-text: #000000;
+  --color-accent: #d4cfc3;
+  --color-light: #ffffff;
+  --color-dark: #222222;
+  --max-width: 1200px;
+
+  --font-main: 'Montserrat', sans-serif;
+  --transition: all 0.6s ease;
+}
+
+/* ===== Reset y configuración base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* ===== Contenedor general ===== */
+.container {
+  width: 90%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* ===== Navegación ===== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--color-light);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--color-dark);
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--color-dark);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.nav-links a:hover {
+  color: var(--color-accent);
+}
+
+#nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+}
+
+/* ===== Sección hero ===== */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--color-light);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--color-dark);
+  color: var(--color-light);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn:hover {
+  background: var(--color-accent);
+  color: var(--color-dark);
+}
+
+.hero-bg img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.25;
+}
+
+/* ===== Secciones generales ===== */
+.section {
+  padding: 5rem 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+/* ===== Sección: Quiénes Somos ===== */
+.about .grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  font-size: 1rem;
+  color: #333;
+}
+
+.about-img img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+/* ===== Sección: Servicios ===== */
+.services-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.service-card {
+  background: var(--color-light);
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  padding: 1.5rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+}
+
+.service-card img {
+  width: 286px;
+  height: 238px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+.service-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.service-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.75rem;
+}
+
+.service-list li {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 4px;
+  padding-left: 16px;
+  position: relative;
+}
+
+.service-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #999;
+}
+
+
+/* ===== Sección: Galería ===== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  transition: var(--transition);
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+/* ===== Sección: Contacto ===== */
+
+/* ===== Información de contacto ===== */
+.contact {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.contact p {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact a {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: var(--color-dark);
+  color: var(--color-light);
+  text-align: center;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+/* ===== Animaciones (Fade + Slide) ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN (Mobile First)
+   ========================================================= */
+
+/* ===== Tablets (768px–1023px) ===== */
+@media (min-width: 768px) {
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+
+  .about .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    gap: 2rem;
+  }
+
+  .service-card img {
+    width: 220px;
+    height: 180px;
+  }
+}
+
+/* ===== Laptops (1024px–1439px) ===== */
+@media (min-width: 1024px) {
+  .hero-content h1 {
+    font-size: 3.5rem;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-text p {
+    font-size: 1.1rem;
+  }
+
+  .container {
+    width: 85%;
+  }
+}
+
+/* ===== Desktops (1440px+) ===== */
+@media (min-width: 1440px) {
+  body {
+    font-size: 18px;
+  }
+
+  .hero-content h1 {
+    font-size: 4rem;
+  }
+
+  .services-grid {
+    gap: 3rem;
+  }
+}
+
+/* ===== Móviles (hasta 767px) ===== */
+@media (max-width: 767px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 10px;
+    flex-direction: column;
+    background: var(--color-light);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 1rem;
+    display: none;
+    z-index: 3;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  #nav-toggle {
+    display: block;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+  }
+}

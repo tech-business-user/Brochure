@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Brochure digital con diseño moderno y responsivo." />
+  <title>Brochure Digital</title>
+
+  <!-- Fuente Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Archivo de estilos -->
+  <link rel="stylesheet" href="css/styles_2.css">
+</head>
+<body>
+  <!-- ======= Encabezado / Navegación ======= -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">BROCHURE</a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <!--<li><a href="#galeria">Galería</a></li>-->
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button id="nav-toggle" aria-label="Abrir menú">☰</button>
+    </nav>
+  </header>
+
+  <!-- ======= Sección principal ======= -->
+  <section id="inicio" class="hero">
+    <div class="hero-content container">
+      <h1 class="reveal">Bienvenido a Nuestro Brochure</h1>
+      <p class="reveal">Diseño moderno, materiales de alta calidad y un estilo que trasciende el tiempo.</p>
+      <a href="#nosotros" class="btn reveal">Conócenos</a>
+    </div>
+    <div class="hero-bg">
+      <img src="assets/page1.webp" alt="Imagen principal del brochure">
+    </div>
+  </section>
+
+  <!-- ======= Sección Quiénes Somos ======= -->
+  <section id="nosotros" class="section about">
+    <div class="container grid two-columns">
+      <div class="about-text reveal">
+        <h2>Quiénes Somos</h2>
+        <p>Somos una empresa dedicada a crear soluciones arquitectónicas y de diseño con un enfoque moderno, combinando innovación, funcionalidad y estética en cada proyecto.</p>
+      </div>
+      <div class="about-img reveal">
+        <img src="assets/page2.webp" alt="Imagen quienes somos">
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Sección Servicios ======= -->
+  <section id="servicios" class="section services">
+    <div class="container">
+      <h2 class="section-title reveal">Nuestros Servicios</h2>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <img src="images/stairs.png" alt="Herrería moderna">
+          <h3>Herrería</h3>
+          <p>Diseños resistentes y sofisticados que combinan durabilidad y elegancia.</p>
+          <ul class="service-list">
+            <li>Escaleras</li>
+            <li>Portones</li>
+            <li>Pérgolas</li>
+            <li>Terrazas</li>
+            <li>Puertas</li>
+          </ul>
+        </article>
+        <article class="service-card reveal">
+          <img src="images/dressing-room.png" alt="Carpintería artesanal">
+          <h3>Carpintería</h3>
+          <p>Acabados finos y materiales nobles que elevan la estética de cada espacio.</p>
+          <ul class="service-list">
+            <li>Closets</li>
+            <li>Puertas</li>
+            <li>Cocinas</li>
+            <li>Barra / Cantina</li>
+            <li>Lambrín natural / CPBC</li>
+          </ul>
+        </article>
+        <article class="service-card reveal">
+          <img src="images/elevator.png" alt="Elevadores">
+          <h3>Elevadores</h3>
+          <p>Sistemas modernos y silenciosos que optimizan la movilidad en tus espacios.</p>
+          <ul class="service-list">
+            <li>Fabricación e instalación</li>
+            <li>Elevadores hidráulicos</li>
+            <li>Elevadores eléctricos</li>
+            <li>Elevadores de tracción</li>
+            <li>Reparación y mantenimiento</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Sección Galería ======= 
+  <section id="galeria" class="section gallery">
+    <div class="container">
+      <h2 class="section-title reveal">Galería de Proyectos</h2>
+      <div class="gallery-grid">
+        <img class="reveal" src="assets/galeria1.webp" alt="Proyecto 1">
+        <img class="reveal" src="assets/galeria2.webp" alt="Proyecto 2">
+        <img class="reveal" src="assets/galeria3.webp" alt="Proyecto 3">
+        <img class="reveal" src="assets/galeria4.webp" alt="Proyecto 4">
+      </div>
+    </div>
+  </section>-->
+
+  <!-- ======= Sección Contacto ======= -->
+  <section id="contacto" class="section contact">
+    <div class="container">
+      <h2 class="section-title reveal">Contáctanos</h2>
+      <p class="reveal">¿Tienes un proyecto en mente? Escríbenos y hagámoslo realidad juntos.</p>
+
+      <p>
+        <strong>Correo:</strong>
+        <a href="mailto:fiatelevadores@gmail.com">
+          fiatelevadores@gmail.com
+        </a>
+      </p>
+
+      <p>
+        <strong>Teléfono:</strong>
+        <a href="tel:+524791499310">
+          (479) 149 93 10
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ======= Pie de página ======= -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Brochure Digital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Script: animaciones de aparición -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const reveals = document.querySelectorAll(".reveal");
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          } else {
+            entry.target.classList.remove("visible");
+          }
+        });
+      }, { threshold: 0.15 });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+  
+  <!--Script: menú hamburguesa adaptable-->
+  <script>
+  const toggle = document.getElementById('nav-toggle');
+  const links = document.querySelector('.nav-links');
+  toggle.addEventListener('click', () => {
+    links.classList.toggle('active');
+  });
+</script>
+</body>
+</html>
